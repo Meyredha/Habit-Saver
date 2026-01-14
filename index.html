@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Habit-Saver</title>
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <div id="welcomeScreen">
+            <h1>Welcome to Habit-Saver</h1>
+            <p>Track your daily habits and build a better you.</p>
+            <button id="startButton">Get Started</button>
+        </div>
+        <div id="schedulelist" style="display:none;">
+            <h2>Your Habits</h2>
+            <button id="addHabitButton">Add Habit</button>
+        </div>
+        <div id="inputArea" style="display:none;">
+            <h2>Add a New Habit</h2>
+            <input type="text" id="habitName" placeholder="Enter your habit name">
+            <input type="time" id="habitTime" placeholder="Enter time for the habit">
+            <button id="saveHabitButton">Save Habit</button>
+        <p id="successfully saved" style="display:none;">Habit saved successfully!</p>
+        <ul id="habitsUl"></ul>
+        <alert id="alert" style="display:none;">Please fill in all fields.</alert>
+        </div>
+    </body>
+</html>
